@@ -37,10 +37,10 @@ root.setProperty("--x-hero", extrude("#EBC9CC", "#6d0613", "22px 40px 0 rgba(20,
     "██║  ██║███████╗╚██████╔╝██║ ╚████║██║╚██████╔╝██║ ╚████║",
     "╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═╝  ╚═══╝╚═╝ ╚═════╝ ╚═╝  ╚═══╝"
   ].join("\n");
-  const days = Math.max(0, Math.ceil((Date.parse("2027-02-05T16:00:00+01:00") - Date.now()) / 86400000));
+  const days = Math.max(0, Math.ceil((Date.parse("2027-04-02T16:00:00+02:00") - Date.now()) / 86400000));
   const mono = "font-family: 'IBM Plex Mono', ui-monospace, monospace;";
   console.log(`%c${banner}`, `${mono} color: #C8102E; font-weight: 700; line-height: 1.05;`);
-  console.log(EN ? `%cHACKATHON · WARSAW · 5–7 FEBRUARY 2027 · IN ${days} DAYS` : `%cHACKATHON · WARSZAWA · 5–7 LUTEGO 2027 · ZA ${days} DNI`, `${mono} color: #C8102E; font-weight: 600; letter-spacing: .2em;`);
+  console.log(EN ? `%cHACKATHON · WARSAW · 2–4 APRIL 2027 · IN ${days} DAYS` : `%cHACKATHON · WARSZAWA · 2–4 KWIETNIA 2027 · ZA ${days} DNI`, `${mono} color: #C8102E; font-weight: 600; letter-spacing: .2em;`);
   console.log(EN ? `%cIf you are looking in here, you fit in with us.%c\nWe are looking for 100 people from universities abroad: 48 hours of code, free to take part.` : `%cSkoro tu zaglądasz, pasujesz do nas.%c\nSzukamy stu osób z zagranicznych uczelni: 48 godzin kodu, udział bezpłatny.`,
     "font: 400 18px Georgia, serif;", `${mono} font-size: 12px;`);
   console.log(`%creturn(home);%c  →  ${location.origin}/${EN ? "en.html" : ""}#rekrutacja`, `${mono} color: #fff; background: #C8102E; padding: 2px 8px; font-weight: 700;`, `${mono} font-size: 12px;`);

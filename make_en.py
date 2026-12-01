@@ -15,17 +15,17 @@ def sync_faq(page):
 
 s = sync_faq((root / "index.html").read_text())
 (root / "index.html").write_text(s)
-LD_PL = '"description": "48 godzin pracy nad wyzwaniami firm i instytucji. 100 uczestników, Warszawa, 5–7 lutego 2027.", "url": "https://www.reunion-hackathon.pl/"'
-LD_EN = '"description": "48 hours of work on challenges from companies and institutions. 100 participants, Warsaw, 5–7 February 2027.", "url": "https://www.reunion-hackathon.pl/en.html"'
+LD_PL = '"description": "48 godzin pracy nad wyzwaniami firm i instytucji. 100 uczestników, Warszawa, 2–4 kwietnia 2027.", "url": "https://www.reunion-hackathon.pl/"'
+LD_EN = '"description": "48 hours of work on challenges from companies and institutions. 100 participants, Warsaw, 2–4 April 2027.", "url": "https://www.reunion-hackathon.pl/en.html"'
 T = [
  ('<html lang="pl">', '<html lang="en">'),
  ('<title>Hackathon AI Warszawa 2027 dla studentów | Reunion Hackathon</title>', '<title>AI Hackathon Warsaw 2027 for students | Reunion Hackathon</title>'),
- ('content="48-godzinny hackathon AI w Warszawie, 5–7 lutego 2027. 100 miejsc dla polskich studentów i absolwentów z zagranicy. Udział bezpłatny, rekrutacja wkrótce."', 'content="48-hour AI hackathon in Warsaw, 5–7 February 2027, for Polish students and graduates of universities abroad. 100 places, free, selection by application."'),
+ ('content="48-godzinny hackathon AI w Warszawie, 2–4 kwietnia 2027. 100 miejsc dla polskich studentów i absolwentów z zagranicy. Udział bezpłatny, rekrutacja wkrótce."', 'content="48-hour AI hackathon in Warsaw, 2–4 April 2027, for Polish students and graduates of universities abroad. 100 places, free, selection by application."'),
  ('<link rel="canonical" href="https://www.reunion-hackathon.pl/">', '<link rel="canonical" href="https://www.reunion-hackathon.pl/en.html">'),
  ('<meta property="og:locale" content="pl_PL">\n<meta property="og:locale:alternate" content="en_GB">', '<meta property="og:locale" content="en_GB">\n<meta property="og:locale:alternate" content="pl_PL">'),
  ('<meta property="og:url" content="https://www.reunion-hackathon.pl/">', '<meta property="og:url" content="https://www.reunion-hackathon.pl/en.html">'),
- ('<meta property="og:title" content="Reunion Hackathon · Warszawa · 5–7 lutego 2027">', '<meta property="og:title" content="Reunion Hackathon · Warsaw · 5–7 February 2027">'),
- ('content="REUNION HACKATHON, Warszawa, 5–7.02.2027"', 'content="REUNION HACKATHON, Warsaw, 5–7.02.2027"'),
+ ('<meta property="og:title" content="Reunion Hackathon · Warszawa · 2–4 kwietnia 2027">', '<meta property="og:title" content="Reunion Hackathon · Warsaw · 2–4 April 2027">'),
+ ('content="REUNION HACKATHON, Warszawa, 2–4.04.2027"', 'content="REUNION HACKATHON, Warsaw, 2–4.04.2027"'),
  (LD_PL, LD_EN),
  ('<a class="lang" href="en.html" hreflang="en" lang="en" aria-label="English version">EN</a>', '<a class="lang" href="./" hreflang="pl" lang="pl" aria-label="Wersja polska">PL</a>'),
  ('>Przejdź do treści<', '>Skip to content<'),
@@ -34,7 +34,7 @@ T = [
  ('>Aplikuj<', '>Apply<'),
  ('aria-label="Główna"', 'aria-label="Main"'),
  ('>Tracki<', '>Tracks<'), ('>Rekrutacja<', '>Recruitment<'), ('>Partnerzy<', '>Partners<'), ('>Zespół<', '>Team<'),
- ('title="Odliczanie do startu: Warszawa, 5–7 lutego 2027"', 'title="Countdown to the start: Warsaw, 5–7 February 2027"'),
+ ('title="Odliczanie do startu: Warszawa, 2–4 kwietnia 2027"', 'title="Countdown to the start: Warsaw, 2–4 April 2027"'),
  ('48 godzin pracy nad wyzwaniami firm i <em>instytucji.</em>', '48 hours of work on challenges from companies and <em>institutions.</em>'),
  ('<p class="theme">Transformacja AI</p>', '<p class="theme">AI Transformation</p>'),
  ('title="Intro: tablica Reunion Hackathon"', 'title="Intro: Reunion Hackathon board"'),
@@ -50,7 +50,7 @@ T = [
  ('WAW · Warszawa', 'WAW · Warsaw'),
  ('<a href="polscy-studenci-za-granica.html">Wszystkie liczby i źródła →</a>', '<a href="polish-students-abroad.html">All numbers and sources →</a>'),
  ('W tych siedmiu krajach studiuje łącznie ponad 12 tys. polskich studentów. Źródła: Eurostat 2024, Nuffic i HESA 2024/25.', 'More than 12,000 Polish students study in these seven countries. Sources: Eurostat 2024, Nuffic and HESA 2024/25.'),
- ('Reunion Hackathon to 48-godzinny hackathon AI w Warszawie, 5–7 lutego 2027, dla 100 polskich studentów i absolwentów zagranicznych uczelni. Udział jest bezpłatny.', 'Reunion Hackathon is a 48-hour AI hackathon in Warsaw, 5–7 February 2027, for 100 Polish students and graduates of universities abroad. Taking part is free.'),
+ ('Reunion Hackathon to 48-godzinny hackathon AI w Warszawie, 2–4 kwietnia 2027, dla 100 polskich studentów i absolwentów zagranicznych uczelni. Udział jest bezpłatny.', 'Reunion Hackathon is a 48-hour AI hackathon in Warsaw, 2–4 April 2027, for 100 Polish students and graduates of universities abroad. Taking part is free.'),
  ('"description": "Sieć polskich studentów za granicą."', '"description": "Network of Polish students abroad."'),
  ('<span class="mono">Organizator</span>', '<span class="mono">Organiser</span>'),
  ('Sieć polskich studentów za granicą · Inspiruj · Jednocz · Wracaj', 'Network of Polish students abroad · Inspire · Unite · Return'),
@@ -73,13 +73,13 @@ T = [
   '<ol class="sr-only" aria-label="Event plan"><li>Friday, 16:00: registration</li><li>Friday, 17:00: opening gala</li><li>Friday, 19:00: find your team</li><li>Friday, 20:00: coding starts</li><li>Saturday, 12:00: pitch workshop</li><li>Sunday, time to be announced: submissions close</li><li>Sunday, time to be announced: presentations</li><li>Sunday, 13:30: lunch</li><li>Sunday, 15:30: closing gala</li><li>Sunday, 17:00: networking</li></ol>'),
  ('data-lines="DZ GODZ  PROGRAM|PT 16:00 REJESTRACJA|PT 17:00 GALA OTWARCIA|PT 19:00 ZNAJDŹ SWÓJ ZESPÓŁ|PT 20:00 START KODOWANIA|SB 12:00 WARSZTAT PITCHU|ND --:-- ZAMKNIĘCIE ZGŁOSZEŃ|ND --:-- PREZENTACJE|ND 13:30 LUNCH|ND 15:30 GALA ZAMKNIĘCIA|ND 17:00 NETWORKING"',
   'data-lines="DAY TIME PROGRAMME|FR 16:00 REGISTRATION|FR 17:00 OPENING GALA|FR 19:00 FIND YOUR TEAM|FR 20:00 CODING STARTS|SA 12:00 PITCH WORKSHOP|SU --:-- SUBMISSIONS CLOSE|SU --:-- PRESENTATIONS|SU 13:30 LUNCH|SU 15:30 CLOSING GALA|SU 17:00 NETWORKING"'),
- ('data-lines-m="PIĄTEK 5.02|16:00 REJESTRACJA|17:00 GALA|19:00 ZESPOŁY|20:00 KODOWANIE|SOBOTA 6.02|12:00 WARSZTAT|NIEDZIELA 7.02|--:-- ODDANIE|--:-- PREZENTACJE|13:30 LUNCH|15:30 FINAŁ|17:00 NETWORKING"',
-  'data-lines-m="FRIDAY 5 FEB|16:00 CHECK-IN|17:00 GALA|19:00 FIND A TEAM|20:00 CODING|SATURDAY 6 FEB|12:00 WORKSHOP|SUNDAY 7 FEB|--:-- SUBMISSION|--:-- PITCHES|13:30 LUNCH|15:30 FINAL|17:00 NETWORKING"'),
- ('>5 lutego<', '>5 February<'), ('<h3>Piątek</h3>', '<h3>Friday</h3>'), ('Otwarcie<i>', 'Opening<i>'), ('Praca<i>', 'Work<i>'), ('<i>od 20:00</i>', '<i>from 20:00</i>'),
- ('>6 lutego<', '>6 February<'), ('<h3>Sobota</h3>', '<h3>Saturday</h3>'), ('<i>całą dobę</i>', '<i>round the clock</i>'),
- ('>7 lutego<', '>7 February<'), ('<h3>Niedziela</h3>', '<h3>Sunday</h3>'), ('<i>do oddania</i>', '<i>until submission</i>'), ('Finał<i>', 'Final<i>'),
+ ('data-lines-m="PIĄTEK 2.04|16:00 REJESTRACJA|17:00 GALA|19:00 ZESPOŁY|20:00 KODOWANIE|SOBOTA 3.04|12:00 WARSZTAT|NIEDZIELA 4.04|--:-- ODDANIE|--:-- PREZENTACJE|13:30 LUNCH|15:30 FINAŁ|17:00 NETWORKING"',
+  'data-lines-m="FRIDAY 2 APR|16:00 CHECK-IN|17:00 GALA|19:00 FIND A TEAM|20:00 CODING|SATURDAY 3 APR|12:00 WORKSHOP|SUNDAY 4 APR|--:-- SUBMISSION|--:-- PITCHES|13:30 LUNCH|15:30 FINAL|17:00 NETWORKING"'),
+ ('>2 kwietnia<', '>2 April<'), ('<h3>Piątek</h3>', '<h3>Friday</h3>'), ('Otwarcie<i>', 'Opening<i>'), ('Praca<i>', 'Work<i>'), ('<i>od 20:00</i>', '<i>from 20:00</i>'),
+ ('>3 kwietnia<', '>3 April<'), ('<h3>Sobota</h3>', '<h3>Saturday</h3>'), ('<i>całą dobę</i>', '<i>round the clock</i>'),
+ ('>4 kwietnia<', '>4 April<'), ('<h3>Niedziela</h3>', '<h3>Sunday</h3>'), ('<i>do oddania</i>', '<i>until submission</i>'), ('Finał<i>', 'Final<i>'),
  ('>Zdjęcie miejsca<', '>Venue photo<'), ('<p class="label">Miejsce</p>', '<p class="label">Venue</p>'), ('<h3 style="margin-top:14px">Warszawa</h3>', '<h3 style="margin-top:14px">Warsaw</h3>'),
- ('W Warszawie, 5–7 lutego 2027. Dokładną lokalizację ogłosimy przed startem rekrutacji.', 'In Warsaw, 5–7 February 2027. We will announce the exact venue before applications open.'),
+ ('W Warszawie, 2–4 kwietnia 2027. Dokładną lokalizację ogłosimy przed startem rekrutacji.', 'In Warsaw, 2–4 April 2027. We will announce the exact venue before applications open.'),
  ('>Nazwa miejsca<', '>Venue name<'), ('<span class="mono">Adres</span>', '<span class="mono">Address</span>'), ('>Dojazd<', '>Getting there<'),
  ('<div class="thin">miejsc</div>', '<div class="thin">places</div>'),
  ('<h2 class="title">Szukamy stu osób.</h2>', '<h2 class="title">We are looking for 100 people.</h2>'),
@@ -105,7 +105,7 @@ T = [
  ('Kto za tym stoi.', 'Who is behind it.'),
  ('Pytania i <em>odpowiedzi.</em>', 'Questions and <em>answers.</em>'),
  ('Czym jest Reunion Hackathon?', 'What is Reunion Hackathon?'),
- ('To 48-godzinny hackathon AI w Warszawie, 5–7 lutego 2027, dla 100 polskich studentów i absolwentów zagranicznych uczelni. Organizuje go Global Polish Student Society (GPSS), sieć polskich studentów za granicą. Udział jest bezpłatny.', 'A 48-hour AI hackathon in Warsaw, 5–7 February 2027, for 100 Polish students and graduates of universities abroad. It is organised by Global Polish Student Society (GPSS), a network of Polish students abroad. Taking part is free.'),
+ ('To 48-godzinny hackathon AI w Warszawie, 2–4 kwietnia 2027, dla 100 polskich studentów i absolwentów zagranicznych uczelni. Organizuje go Global Polish Student Society (GPSS), sieć polskich studentów za granicą. Udział jest bezpłatny.', 'A 48-hour AI hackathon in Warsaw, 2–4 April 2027, for 100 Polish students and graduates of universities abroad. It is organised by Global Polish Student Society (GPSS), a network of Polish students abroad. Taking part is free.'),
  ('Kto może aplikować?', 'Who can apply?'),
  ('Polscy studenci i absolwenci uczelni zagranicznych, głównie kierunków informatycznych, AI/ML, inżynieryjnych i data science. Wybieramy na podstawie aplikacji. Dokładne kryteria opublikujemy razem z formularzem.',
   'Polish students and graduates of universities abroad, mainly in computer science, AI/ML, engineering and data science. We select based on applications. We will publish the exact criteria together with the form.'),
@@ -134,7 +134,7 @@ T = [
  ('aria-label="Global Polish Student Society, strona organizatora"', 'aria-label="Global Polish Student Society, organiser\'s website"'),
  ('<span class="lbl">Organizator</span>', '<span class="lbl">Organiser</span>'),
  ('>Regulamin (wersja robocza)<', '>Terms (draft)<'), ('>Polityka prywatności<', '>Privacy policy<'), ('>Polityka prywatności wydarzeń<', '>Event privacy policy (PL)<'), ('href="polscy-studenci-za-granica.html">Polscy studenci za granicą: liczby<', 'href="polish-students-abroad.html">Polish students abroad: data<'),
- ('Reunion Hackathon, Warszawa, 5–7 lutego 2027</p>', 'Reunion Hackathon, Warsaw, 5–7 February 2027</p>'),
+ ('Reunion Hackathon, Warszawa, 2–4 kwietnia 2027</p>', 'Reunion Hackathon, Warsaw, 2–4 April 2027</p>'),
 ]
 for a, b in T:
     if a not in s: sys.exit(f"MISSING: {a[:90]}")
