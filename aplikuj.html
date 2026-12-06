@@ -104,6 +104,11 @@ footer a{display:inline-block;padding:10px 0}
 @media(min-width:701px){.by span{font-size:20px;max-width:none}.top{padding:8px 56px}main,footer{padding-left:56px;padding-right:56px;max-width:calc(720px + 112px)}}
 @media(prefers-reduced-motion:no-preference){.step{animation:in .2s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
 </style>
+<!-- visit statistics: self-hosted Umami on the Dojazdomat server, no cookies -->
+<script defer src="https://dojazdomat.pl/u/s.js" data-website-id="79790156-dc08-479e-89b3-cb0e3fdd5059" data-host-url="https://dojazdomat.pl/u" data-domains="www.reunion-hackathon.pl,reunion-hackathon.pl"></script>
+<!-- session replay + heatmaps (all text and inputs masked) and click/section/scroll events -->
+<script defer src="https://dojazdomat.pl/u/recorder.js" data-website-id="79790156-dc08-479e-89b3-cb0e3fdd5059" data-host-url="https://dojazdomat.pl/u"></script>
+<script defer src="/stats.js?v=1"></script>
 </head>
 <body>
 <div class="top"><div class="brand-row"><a class="brand" href="./" aria-label="Reunion Hackathon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M21.59 2.01 A22.13 22.13 0 0 0 23.40 46.12" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round"/><path d="M33.58 43.94 A22.13 22.13 0 0 0 32.84 3.72" fill="none" stroke="#fff" stroke-width="3.75" stroke-linecap="round"/><circle cx="27.72" cy="24" r="4.39" fill="#fff"/></svg></a><a class="by" href="https://globalpolsoc.com" target="_blank" rel="noopener" aria-label="Organizator: Global Polish Student Society"><picture><source srcset="assets/logos/gpss-planet-white.webp" type="image/webp"><img width="505" height="512" src="assets/logos/gpss-planet-white.png" alt="Logo GPSS"></picture><span>Global Polish Student Society</span></a></div><a class="back" href="./">← Strona główna</a></div>
@@ -269,7 +274,7 @@ const steps = [...f.querySelectorAll(".step")];
 let cur = 0;
 
 const store = (fn) => { try { return fn(localStorage); } catch { return null; } };
-const track = (name, params) => { if (typeof gtag === "function") gtag("event", name, params); };
+const track = (name, params) => { if (typeof gtag === "function") gtag("event", name, params); window.rhTrack ? window.rhTrack(name, params) : (window.rhQ ||= []).push([name, params]); };
 
 /* Split-flap header: the step name flips in letter by letter. */
 const flap = document.getElementById("flap");
@@ -317,7 +322,7 @@ function stepValid(i) {
   const fields = [...steps[i].querySelectorAll("input,select,textarea")];
   const bad = fields.filter((el) => !el.validity.valid);
   fields.forEach((el) => link(el, !el.validity.valid));
-  if (bad.length) { bad[0].reportValidity(); bad[0].focus(); return false; }
+  if (bad.length) { track("apply_invalid", { step: i + 1, field: bad[0].name }); bad[0].reportValidity(); bad[0].focus(); return false; }
   if (i === 1) {
     const file = f.cv.files[0];
     if (file && (file.size > 5 * 1024 * 1024 || !/\.pdf$/i.test(file.name))) return err("CV musi być plikiem PDF do 5 MB.", f.cv);
@@ -408,11 +413,12 @@ f.addEventListener("submit", async (e) => {
       attribution: attribution(),
       adult: f.adult.checked, gdpr_consent: f.gdpr.checked, image_consent: f.image.checked,
     } });
-    track("sign_up", { method: "application_form" });
+    track("sign_up", { method: "application_form", level: f.level.value, team: f.team.value, first_hackathon: f.first.value, source: f.source.value, cv: Boolean(file) });
     store((s) => s.removeItem(DRAFT));
     f.hidden = true; document.querySelector(".board").hidden = true; st.textContent = "";
     const done = document.getElementById("done"); done.hidden = false; done.focus();
   } catch (x) {
+    track("apply_error", { reason: x.status === 429 ? "rate_limit" : /CV|PDF|File/.test(x.message) ? "cv" : "send" });
     st.className = "status err"; st.textContent = message(x); go.disabled = prev.disabled = false;
   }
 });
