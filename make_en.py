@@ -142,7 +142,7 @@ for a, b in T:
 s = sync_faq(s)
 (root / "en.html").write_text(s)
 # leftovers: diacritics, or Polish words without them
-POLISH = re.compile(r"\b(Tracki|Rekrutacja|Partnerzy|Zespół|Organizator|Miejsce|Pakiety|Warszawa|lutego|Aplikuj|Kontakt|Napisz|godzin|miejsc|wkrótce)\b")
+POLISH = re.compile(r"\b(Tracki|Rekrutacja|Partnerzy|Zespół|Organizator|Miejsce|Pakiety|Warszawa|lutego|kwietnia|Aplikuj|Kontakt|Napisz|godzin|miejsc|wkrótce)\b")
 for n, line in enumerate(s.splitlines(), 1):
     hits = sorted(set(re.findall(r"[\w-]*[ąćęłńóśźżĄĆĘŁŃÓŚŹŻ][\w-]*", line)) | set(POLISH.findall(line)))
     if hits: print(n, hits)

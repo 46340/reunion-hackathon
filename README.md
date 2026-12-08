@@ -1,6 +1,6 @@
 # Reunion Hackathon · www.reunion-hackathon.pl
 
-Strona Reunion Hackathon (Warszawa, 5–7 lutego 2027), design „Lotnisko”: czerwień i biel, tablica split-flap jako intro i odliczanie, REUNION HACKATHON w kroju Big Shoulders, globus 3D z łukami z 7 krajów, kod jako drugi motyw. Czysty HTML, CSS i JS, bez build stepu. Każdy push na `main` wdraża stronę na Vercel.
+Strona Reunion Hackathon (Warszawa, 2–4 kwietnia 2027), design „Lotnisko”: czerwień i biel, tablica split-flap jako intro i odliczanie, REUNION HACKATHON w kroju Big Shoulders, globus 3D z łukami z 7 krajów, kod jako drugi motyw. Czysty HTML, CSS i JS, bez build stepu. Każdy push na `main` wdraża stronę na Vercel.
 
 Na każdym adresie poza `www.reunion-hackathon.pl` Vercel wysyła `X-Robots-Tag: noindex` (`vercel.json`), więc podgląd nie trafia do Google, a docelowa domena będzie indeksowana od razu po podpięciu.
 

@@ -1,10 +1,10 @@
 # Reunion Hackathon
 
-> A 48-hour hackathon in Warsaw, 5–7 February 2027, for 100 Polish students and recent graduates of universities abroad. Theme: AI transformation. Free to take part, with selection by application. Organised by Global Polish Student Society (GPSS).
+> A 48-hour hackathon in Warsaw, 2–4 April 2027, for 100 Polish students and recent graduates of universities abroad. Theme: AI transformation. Free to take part, with selection by application. Organised by Global Polish Student Society (GPSS).
 
 Status (13 October 2026): applications are not open yet; the form will appear on the website.
 
-- Dates: 5–7 February 2027. Friday 16:00 registration, 17:00 opening gala, 20:00 coding starts; Saturday 12:00 pitching workshop; Sunday 15:30 closing gala.
+- Dates: 2–4 April 2027. Friday 16:00 registration, 17:00 opening gala, 20:00 coding starts; Saturday 12:00 pitching workshop; Sunday 15:30 closing gala.
 - Place: Warsaw, Poland. The exact venue will be announced before applications open.
 - Who: 100 places for Polish students and recent graduates of universities abroad, mainly computer science, AI/ML, engineering and data science.
 - Tracks: AI for people, AI in business and AI in government (partner tracks), plus an open track for a partner's own challenge.

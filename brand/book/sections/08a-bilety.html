@@ -55,7 +55,7 @@
   <aside class="rail"><h2>Bilet: <br>specyfikacja</h2>
     <p>Karta pokładowa w&nbsp;rozmiarze biletu lotniczego. Plik do druku ma 3&nbsp;mm spadu z&nbsp;każdej strony.</p>
     <ul><li>Format 203 × 82 mm</li><li>Karton 300 g</li><li>Spad 3 mm, czerwień do krawędzi</li><li>Nacięcia i perforację robi drukarnia</li></ul>
-    <ul><li>Z bazy: imię i&nbsp;nazwisko, miasto uczelni (kod IATA), miejsce 001–100</li><li>Stałe: WAW, 05.02.2027, 16:00, bramka „wkrótce”</li></ul>
+    <ul><li>Z bazy: imię i&nbsp;nazwisko, miasto uczelni (kod IATA), miejsce 001–100</li><li>Stałe: WAW, 02.04.2027, 16:00, bramka „wkrótce”</li></ul>
     <p class="k">Litery (1&nbsp;mm = 4&nbsp;px)</p>
     <ul><li>IATA: Big Shoulders 900, 23&nbsp;mm</li><li>Miejsce: Barlow Condensed 100, 21&nbsp;mm</li><li>Pola: Big Shoulders 800, 6&nbsp;mm</li><li>Etykiety: Plex Mono 500, 2,5&nbsp;mm</li></ul></aside>
   <div class="canvas white" id="c2"></div>
@@ -199,7 +199,7 @@
     <p class="callout r" style="left:12px;top:${ry(100)}px;width:230px;--len:${BL + 100 * S - 274}px;text-align:right">znak słowny<br>58 px, 14,5 mm</p>
     <p class="callout r" style="left:12px;top:${ry(250)}px;width:230px;--len:${BL + 22 * S - 254}px;text-align:right">imię<br>Big Shoulders 900</p>
     <p class="callout r" style="left:12px;top:${ry(395)}px;width:230px;--len:${BL + 22 * S - 254}px;text-align:right">miejsce, trasa, zespół</p>
-    ${roles.map(([r, n, a, b], i) => `<div class="swatch" style="left:1000px;top:${130 + i * 120}px;width:490px;grid-template-columns:280px 1fr"><div class="band role ${r}" style="width:280px">${n}<span>05–07.02.2027</span></div><p>${a}<br><em>${b}</em></p></div>`).join("")}
+    ${roles.map(([r, n, a, b], i) => `<div class="swatch" style="left:1000px;top:${130 + i * 120}px;width:490px;grid-template-columns:280px 1fr"><div class="band role ${r}" style="width:280px">${n}<span>02–04.04.2027</span></div><p>${a}<br><em>${b}</em></p></div>`).join("")}
     <p class="tag" style="left:1000px;top:${130 + 5 * 120 - 10}px">Pas roli: 4 px = 1 mm ramki</p>`;
 
   // ---- 7 lanyards: scale 1.1 -> 4,4 px per mm; every ribbon is exactly one repeat (1232 px = 280 mm), cut at the repeat boundary
