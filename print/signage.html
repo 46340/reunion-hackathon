@@ -42,7 +42,7 @@
   const sign = (cls, p, t, s, deg) => `<div class="sign ${cls} ${cls === "white" ? "" : "grain"}" data-shot="znak-${p}"><div class="pic">${pic[p]}</div><div class="txt"><div class="t">${t}</div><div class="s"><span>${s}</span><svg viewBox="0 0 100 100" style="transform:rotate(${deg}deg);width:54px;height:54px;fill:none;stroke:currentColor"><path d="M14 50h66M52 22l28 28-28 28" stroke-width="10"/></svg></div></div></div>`;
   const tent = (n) => `<div class="tent" data-shot="stol-${n}"><div class="band"><span class="lockup">${Print.mark()}Reunion Hackathon</span><span>Stanowisko</span></div>
     <div class="num"><b>${n}</b><div><dt>Zespół</dt><div class="line"></div><dt>Ścieżka</dt><div class="line"></div></div></div>
-    <div class="foot"><span>WAW · 05–07.02.2027</span><span>return(home);</span></div></div>`;
+    <div class="foot"><span>WAW · 02–04.04.2027</span><span>return(home);</span></div></div>`;
   document.getElementById("wall").innerHTML = [
     sign("", "reg", "Rejestracja", "Identyfikatory · od 16:00", 0),
     sign("ink", "hall", "Sala główna", "Stanowiska zespołów · całą dobę", -90),
@@ -54,7 +54,7 @@
       <div class="ttl"><div class="block" id="ab">PLAN</div><p class="say">48 godzin. Od pomysłu do <em>demo.</em></p></div>
       <div class="bd"><iframe class="board" id="abd"></iframe></div>
       <div class="g">${Print.globe({ op: 1, width: 6, arcs: false })}</div>
-      <div class="ft"><span>Warszawa · 5–7 lutego 2027</span><span>reunion-hackathon.pl</span></div>
+      <div class="ft"><span>Warszawa · 2–4 kwietnia 2027</span><span>reunion-hackathon.pl</span></div>
     </section>`,
   ].join("");
   Print.block(document.getElementById("ab"), 210);

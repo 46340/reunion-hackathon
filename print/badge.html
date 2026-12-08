@@ -73,7 +73,7 @@
           <div style="text-align:right"><dt>Edycja</dt><dd>01 · Warszawa</dd></div>`}
         </dl>
       </div>
-      <div class="role ${role}">${label}<span>05–07.02.2027</span></div>
+      <div class="role ${role}">${label}<span>02–04.04.2027</span></div>
     </article>`;
   document.getElementById("badges").innerHTML = [
     badge("uczestnik", "Uczestnik", "", "Uczelnia", "—", "042", "LHR"),
@@ -87,7 +87,7 @@
   // lanyard repeat: name, mark, swallow, dates, return(home);
   const sw = (fill) => `<svg class="sw" viewBox="-110 -100 190 180">${Print.swallow(0, 0, 0, 1, fill)}</svg>`;
   const lan = (cls, a, b, planet) => `<div class="lanyard ${cls}" data-shot="lanyard-${cls}">${[0, 1].map(() =>
-    `${Print.mark(a, b).replace("<svg", '<svg class="mk"')}<span class="t">Reunion Hackathon</span>${sw(b)}<span class="m">Warszawa · 5–7.02.2027</span>${Print.gpss(planet)}<span class="m">return(home);</span>${sw(b)}`).join("")}</div>`;
+    `${Print.mark(a, b).replace("<svg", '<svg class="mk"')}<span class="t">Reunion Hackathon</span>${sw(b)}<span class="m">Warszawa · 2–4.04.2027</span>${Print.gpss(planet)}<span class="m">return(home);</span>${sw(b)}`).join("")}</div>`;
   document.getElementById("lanyards").innerHTML = lan("red", "#fff", "#fff", "white") + lan("ink", "#fff", "#C8102E", "white") + lan("white", "#141210", "#C8102E", "red");
 
   const Q = new URLSearchParams(location.search), view = Q.get("view"), bleed = Q.get("bleed") === "1", B = bleed ? 12 : 0;

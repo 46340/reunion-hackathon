@@ -37,7 +37,7 @@
 <div class="wall" id="wall"></div>
 <script src="print.js"></script>
 <script>
-  const route = (col) => `<div class="iata">LHR <b>→ WAW</b></div><svg viewBox="0 0 380 90"><path d="M10 80 Q190 -20 370 80" fill="none" stroke="${col}" stroke-width="2.5" stroke-dasharray="8 8"/>${Print.swallow(200, 32, 10, .3, col === "#fff" ? "#fff" : "#C8102E")}</svg><p class="mono">Londyn → Warszawa · 05.02.2027</p>`;
+  const route = (col) => `<div class="iata">LHR <b>→ WAW</b></div><svg viewBox="0 0 380 90"><path d="M10 80 Q190 -20 370 80" fill="none" stroke="${col}" stroke-width="2.5" stroke-dasharray="8 8"/>${Print.swallow(200, 32, 10, .3, col === "#fff" ? "#fff" : "#C8102E")}</svg><p class="mono">Londyn → Warszawa · 02.04.2027</p>`;
   const cert = (red) => `
     <section class="cert ${red ? "red grain" : ""}" data-shot="${red ? "certyfikat-zwyciezca" : "certyfikat-uczestnik"}">
       <div class="frame"></div>
@@ -45,7 +45,7 @@
       <div class="hd"><span class="lockup">${red ? Print.mark() : Print.mark("#141210", "#C8102E")}Reunion Hackathon<span class="by">${Print.gpss(red ? "white" : "red")}</span></span><span>Certyfikat · Edycja 01</span></div>
       <p class="kind">${red ? "Zwycięski <em>zespół.</em>" : "Certyfikat <em>uczestnictwa.</em>"}</p>
       <div class="col"><dl class="who"><dt>${red ? "Zespół" : "Pasażer"}</dt><dd class="tpl">${red ? "Nazwa zespołu" : "Imię Nazwisko"}</dd></dl>
-      <p class="why">${red ? "Pierwsze miejsce w&nbsp;ścieżce partnerskiej. 48&nbsp;godzin pracy nad wyzwaniem z&nbsp;obszaru transformacji&nbsp;AI." : "Za udział w&nbsp;Reunion Hackathon: 48&nbsp;godzin pracy nad realnym wyzwaniem z&nbsp;obszaru transformacji&nbsp;AI."}<br><br>Warszawa, 5–7 lutego 2027.</p></div>
+      <p class="why">${red ? "Pierwsze miejsce w&nbsp;ścieżce partnerskiej. 48&nbsp;godzin pracy nad wyzwaniem z&nbsp;obszaru transformacji&nbsp;AI." : "Za udział w&nbsp;Reunion Hackathon: 48&nbsp;godzin pracy nad realnym wyzwaniem z&nbsp;obszaru transformacji&nbsp;AI."}<br><br>Warszawa, 2–4 kwietnia 2027.</p></div>
       ${red ? `<div class="place"><b>01</b><p class="mono">Miejsce · ścieżka partnerska</p></div>` : `<div class="route">${route("#C8102E")}</div>`}
       <div class="sig"><div>Adam Bączek<span>Lead, Reunion Hackathon</span></div><div>Global Polish Student Society<span>Organizator</span></div><span class="mono" style="font-size:13px">return(home);</span></div>
     </section>`;

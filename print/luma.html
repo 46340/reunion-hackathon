@@ -1,0 +1,38 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><title>Reunion Hackathon · Luma cover</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600..900&family=Barlow+Condensed:wght@100;300&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="print.css">
+<style>
+  /* Luma event cover: square 1:1, 1080 x 1080 (rendered 3x) */
+  .wall { padding: 40px; }
+  .luma { width: 1080px; height: 1080px; }
+  .head { position: absolute; left: 60px; right: 60px; top: 52px; display: flex; justify-content: space-between; align-items: center; z-index: 3; font: 600 19px "IBM Plex Mono"; letter-spacing: .18em; text-transform: uppercase; }
+  .head .lockup { font-size: 24px; }
+  .center { position: absolute; left: 0; right: 0; text-align: center; z-index: 2; }
+  .g { position: absolute; z-index: 1; opacity: .2; } .g svg { width: 100%; height: 100%; }
+  .say { font: 400 54px/1.05 "Instrument Serif"; } .say em { font-style: italic; }
+  .partners { position: absolute; left: 60px; right: 60px; bottom: 52px; z-index: 3; border-top: 2px solid rgba(255,255,255,.55); padding-top: 26px; }
+  .partners .lbl { font: 600 16px "IBM Plex Mono"; letter-spacing: .2em; text-transform: uppercase; opacity: .85; margin-bottom: 26px; display: flex; justify-content: space-between; }
+  .logos { display: flex; justify-content: space-between; align-items: center; padding: 0 20px; }
+  .logos img { display: block; filter: brightness(0) invert(1); } /* all partner logos in white on brand red */
+</style></head><body>
+<div class="wall" id="wall"></div>
+<script src="print.js"></script>
+<script>
+  const lock = (tone) => `<span class="lockup">${Print.mark()}Reunion Hackathon<span class="by">${Print.gpss(tone)}</span></span>`;
+  document.getElementById("wall").innerHTML = `
+  <section class="sheet grain luma" data-shot="luma-cover">
+    <div class="head">${lock("white")}<span>48h · 100 miejsc</span></div>
+    <div class="g" style="left:90px;width:900px;top:90px;height:900px">${Print.globe({ op: 1, width: 6, arcs: false })}</div>
+    <div class="center" style="top:355px"><div class="block" id="bl" style="line-height:.95">REUNION<br>HACKATHON</div></div>
+    <div class="partners">
+      <div class="lbl"><span>Partnerzy</span><span>reunion-hackathon.pl</span></div>
+      <div class="logos">
+        <img src="../assets/logos/sponsors/oracle.svg" alt="Oracle" style="height:30px">
+        <img src="../assets/logos/sponsors/elevenlabs.svg" alt="ElevenLabs" style="height:34px">
+        <img src="../assets/logos/sponsors/ideas.svg" alt="IDEAS Instytut Badawczy" style="height:50px">
+      </div>
+    </div>
+  </section>`;
+  Print.block(document.getElementById("bl"), 185);
+</script>
+</body></html>
