@@ -20,6 +20,7 @@
 <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Barlow:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
@@ -58,7 +59,6 @@ footer a{display:inline-block;padding:10px 0}
 <!-- visit statistics: self-hosted Umami on the Dojazdomat server, no cookies -->
 <script defer src="https://dojazdomat.pl/u/s.js" data-website-id="79790156-dc08-479e-89b3-cb0e3fdd5059" data-host-url="https://dojazdomat.pl/u" data-domains="www.reunion-hackathon.pl,reunion-hackathon.pl"></script>
 <!-- session replay + heatmaps (all text and inputs masked) and click/section/scroll events -->
-<script defer src="https://dojazdomat.pl/u/recorder.js" data-website-id="79790156-dc08-479e-89b3-cb0e3fdd5059" data-host-url="https://dojazdomat.pl/u"></script>
 <script defer src="/stats.js?v=1"></script>
 </head>
 <body>
@@ -182,8 +182,8 @@ footer a{display:inline-block;padding:10px 0}
 <ol>
 <li>Strona internetowa reunion-hackathon.pl wykorzystuje niezbędne pliki cookies oraz podobne technologie, tj. niewielkie informacje tekstowe zapisywane na urządzeniu końcowym Użytkownika w związku z korzystaniem ze strony internetowej, a wyłącznie za zgodą Użytkownika także analityczne pliki cookies Google Analytics oraz marketingowe pliki cookies Google Ads.</li>
 <li>Analityczne pliki cookies Google Analytics oraz marketingowe pliki cookies Google Ads (dostawca obu: Google Ireland Limited) służą do tworzenia statystyk korzystania ze strony oraz do mierzenia skuteczności reklam i kierowania reklam do osób, które odwiedziły stronę. Są zapisywane dopiero po kliknięciu „Akceptuję” w banerze cookies. Bez tej zgody narzędzie Google przesyła wyłącznie sygnały bez plików cookies i bez identyfikatorów Użytkownika (np. informację o wyświetleniu strony), które Google wykorzystuje do modelowania zbiorczych statystyk. Zgodę można w każdej chwili wycofać, klikając „Ustawienia cookies” w stopce strony; wycofanie zgody nie wpływa na zgodność z prawem przetwarzania przed jej wycofaniem.</li>
-<li>Niezależnie od zgody strona zbiera statystyki odwiedzin bez użycia plików cookies. Służy do tego narzędzie Umami, które działa na prywatnym serwerze w Europie, a nie u zewnętrznej firmy analitycznej. Umami zapisuje odwiedzone podstrony, stronę, z której Użytkownik trafił na stronę, typ urządzenia, przeglądarkę, system, język, rozdzielczość ekranu, czas ładowania strony oraz kraj, region i miasto ustalone z adresu IP. Sam adres IP nie jest zapisywany. Odwiedziny z jednej wizyty łączy losowy identyfikator wyliczany z adresu IP i danych przeglądarki; nie zawiera on imienia, adresu e-mail ani adresu IP.</li>
-<li>Umami zapisuje też, jak Użytkownik korzysta ze strony: kliknięcia w przyciski i linki (np. zapis na Luma, adres e-mail, profile LinkedIn), obejrzane sekcje, otwarte pytania FAQ, głębokość przewinięcia, kroki formularza zgłoszeniowego i błędy strony. Z formularza trafiają tam wyłącznie zbiorcze odpowiedzi wyboru (np. poziom studiów, źródło informacji o wydarzeniu), nigdy wpisany tekst, imię, adres e-mail ani CV. Umami nagrywa również przewijanie i kliknięcia, z których powstają mapy kliknięć i nagrania sesji; cały tekst strony i wszystko, co Użytkownik wpisuje w pola, jest w nagraniu zamaskowane, a nagranie trwa najwyżej 10 minut.</li>
+<li>Niezależnie od zgody strona zbiera statystyki odwiedzin bez użycia plików cookies (nagrania sesji wymagają zgody, patrz niżej). Służy do tego narzędzie Umami, które działa na prywatnym serwerze w Europie, a nie u zewnętrznej firmy analitycznej. Umami zapisuje odwiedzone podstrony, stronę, z której Użytkownik trafił na stronę, typ urządzenia, przeglądarkę, system, język, rozdzielczość ekranu, czas ładowania strony oraz kraj, region i miasto ustalone z adresu IP. Sam adres IP nie jest zapisywany. Odwiedziny z jednej wizyty łączy losowy identyfikator wyliczany z adresu IP i danych przeglądarki; nie zawiera on imienia, adresu e-mail ani adresu IP.</li>
+<li>Umami zapisuje też, jak Użytkownik korzysta ze strony: kliknięcia w przyciski i linki (np. zapis na Luma, adres e-mail, profile LinkedIn), obejrzane sekcje, otwarte pytania FAQ, głębokość przewinięcia, kroki formularza zgłoszeniowego i błędy strony. Z formularza trafiają tam wyłącznie zbiorcze odpowiedzi wyboru (np. poziom studiów, źródło informacji o wydarzeniu), nigdy wpisany tekst, imię, adres e-mail ani CV. Nagrania sesji i mapy kliknięć, czyli zapis przewijania i kliknięć w czasie wizyty, włączają się wyłącznie po wyrażeniu zgody na banerze cookies; bez zgody ten skrypt w ogóle się nie uruchamia. Cały tekst strony i wszystko, co Użytkownik wpisuje w pola, jest w nagraniu zamaskowane, a nagranie trwa najwyżej 10 minut.</li>
 <li>Statystyki i nagrania można wyłączyć na danym urządzeniu, wpisując w konsoli przeglądarki <code>localStorage.setItem("umami.disabled", "1")</code>. Działają też blokery skryptów śledzących.</li>
 <li>Niezbędne pliki cookies są wykorzystywane w celu:
 <ol type="a">

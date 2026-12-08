@@ -5,7 +5,7 @@
   /* v3: red + white, Trepkowski blocks, thin caps, serif accents, the split-flap board as a component */
   :root {
     --red: #C8102E; --red-deep: #8E0B20; --white: #FBF9F5; --paper: #F1ECE3; --ink: #141210; --ink-60: rgba(20,18,16,.62);
-    --ink-14: rgba(20,18,16,.14); --w-70: rgba(255,255,255,.72); --w-25: rgba(255,255,255,.25);
+    --ink-14: rgba(20,18,16,.14); --w-70: rgba(255,255,255,.85); --w-25: rgba(255,255,255,.25);
     --block: "Big Shoulders Display"; --thin: "Barlow Condensed"; --body: "Barlow"; --serif: "Instrument Serif"; --mono: "IBM Plex Mono";
     --wrap: 1280px; --g: 56px;
   }

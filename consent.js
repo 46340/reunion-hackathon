@@ -16,7 +16,21 @@
   window.dataLayer = window.dataLayer || [];
   function gtag() { dataLayer.push(arguments); }
   const setConsent = (v) => gtag("consent", "update", { ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v });
-  const grant = () => setConsent("granted");
+  const grant = () => { setConsent("granted"); loadRecorder(); };
+
+  // Umami session replay: records pointer moves, clicks and page content, so it
+  // waits for consent. Plain Umami page views stay outside this gate: cookieless.
+  let recorderOn = false;
+  function loadRecorder() {
+    if (recorderOn) return;
+    recorderOn = true;
+    const s = document.createElement("script");
+    s.defer = true;
+    s.src = "https://dojazdomat.pl/u/recorder.js";
+    s.dataset.websiteId = "79790156-dc08-479e-89b3-cb0e3fdd5059";
+    s.dataset.hostUrl = "https://dojazdomat.pl/u";
+    document.head.append(s);
+  }
   const dropGoogleCookies = () => {
     document.cookie.split(";").map((c) => c.split("=")[0].trim()).filter((n) => /^(_ga|_gid|_gcl)/.test(n)).forEach((n) => {
       for (const d of ["", "; domain=" + location.hostname, "; domain=." + location.hostname.replace(/^www\./, "")])

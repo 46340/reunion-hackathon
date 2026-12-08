@@ -21,6 +21,7 @@
 <link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Barlow:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
@@ -107,7 +108,6 @@ footer a{display:inline-block;padding:10px 0}
 <!-- visit statistics: self-hosted Umami on the Dojazdomat server, no cookies -->
 <script defer src="https://dojazdomat.pl/u/s.js" data-website-id="79790156-dc08-479e-89b3-cb0e3fdd5059" data-host-url="https://dojazdomat.pl/u" data-domains="www.reunion-hackathon.pl,reunion-hackathon.pl"></script>
 <!-- session replay + heatmaps (all text and inputs masked) and click/section/scroll events -->
-<script defer src="https://dojazdomat.pl/u/recorder.js" data-website-id="79790156-dc08-479e-89b3-cb0e3fdd5059" data-host-url="https://dojazdomat.pl/u"></script>
 <script defer src="/stats.js?v=1"></script>
 </head>
 <body>
@@ -131,6 +131,12 @@ footer a{display:inline-block;padding:10px 0}
   <noscript><p class="status err">Formularz potrzebuje JavaScriptu. Włącz go albo napisz do hackathon@globalpolsoc.com.</p></noscript>
 
   <form id="f" novalidate>
+    <!-- Bot trap: a real person never sees this, so anything typed here means a script.
+         Positioned off-screen rather than hidden, because form fillers skip display:none. -->
+    <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden" aria-hidden="true">
+      <label for="website">Strona (nie wypełniaj)</label>
+      <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+    </div>
     <fieldset class="step" data-step="1" data-name="O TOBIE">
       <legend>O Tobie</legend>
       <div class="field">
@@ -395,6 +401,7 @@ prev.addEventListener("click", () => show(cur - 1, true));
 
 f.addEventListener("submit", async (e) => {
   e.preventDefault();
+  if (f.website.value) return;   // bot trap filled: drop it without a hint
   if (!stepValid(cur)) return;
   if (cur < steps.length - 1) { show(cur + 1, true); saveDraft(); return; }
   const file = f.cv.files[0];
