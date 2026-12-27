@@ -25,6 +25,7 @@ Status (13 October 2026): applications are not open yet; the form will appear on
 
 - [Reunion Hackathon (Polish)](https://www.reunion-hackathon.pl/): the full event page in Polish, with tracks, agenda, recruitment, partners, team and FAQ
 - [Reunion Hackathon (English)](https://www.reunion-hackathon.pl/en.html): the same event page in English
+- [Brand rules](https://www.reunion-hackathon.pl/brand/brand.md): colours, fonts, logo and layout for anyone making a graphic (page in Polish: https://www.reunion-hackathon.pl/brand)
 
 ## Organiser
 

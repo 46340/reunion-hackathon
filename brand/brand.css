@@ -1,0 +1,76 @@
+/* Brand book page. The rules it shows: colours, type and logo of the live site (styles.css). */
+:root{--red:#C8102E;--white:#FBF9F5;--paper:#F1ECE3;--ink:#141210;--block:"Big Shoulders Display",sans-serif}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--white);color:var(--ink);font:400 18px/1.55 Barlow,system-ui,sans-serif}
+a{color:var(--red);text-underline-offset:3px}
+ul{list-style:none;padding:0}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.top{background:var(--red);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 20px}
+.top a{color:#fff}
+.brand-row{display:flex;align-items:center;gap:14px}
+.brand-row a{display:flex;align-items:center;min-height:44px;text-decoration:none}
+.brand svg{width:30px;height:30px}
+.by{gap:10px;padding-left:14px;border-left:1px solid #fff}
+.by img{height:30px;width:auto;display:block}
+.by span{font:800 16px/1.1 var(--block);text-transform:uppercase;letter-spacing:.06em;color:#fff;max-width:7em}
+.back{display:inline-flex;align-items:center;min-height:44px;font-weight:600;white-space:nowrap}
+.hero{background:var(--red);color:#fff;padding-block:40px 64px}
+.hero>*,section,footer{padding-inline:max(20px,calc((100vw - 1168px)/2))}
+h1,h2,h3{font-family:var(--block);font-weight:900;text-transform:uppercase}
+h1{font-size:clamp(72px,15vw,200px);line-height:.9}
+h2{font-size:clamp(48px,7vw,88px);line-height:1;margin-bottom:32px}
+h3{font-size:32px;line-height:1.1;margin:48px 0 16px}
+.lead{font-size:22px;line-height:1.45;margin-top:24px}
+.get{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;background:#fff;color:var(--red);font-weight:600;text-decoration:none;border:2px solid #fff}
+.btn.line{background:none;color:#fff}
+section{padding-block:72px 0}
+section>p{max-width:40em;margin-top:32px}
+.swatches{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.swatches.four{grid-template-columns:repeat(4,1fr)}
+.swatches li:has(.big){grid-column:1/-1}
+.sw{position:relative;width:100%;height:100%;min-height:240px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:20px;border:1px solid rgb(20 18 16/.14);background:var(--c);color:var(--t);font:400 16px/1.4 Barlow,sans-serif;text-align:left;cursor:pointer}
+.sw.big{min-height:360px;border:0}
+.sw b{font:900 32px/1.1 var(--block);text-transform:uppercase}
+.hex{font:600 20px/1.5 "IBM Plex Mono",monospace}
+.big b{font-size:clamp(48px,7vw,88px)}.big .hex{font-size:clamp(28px,4vw,48px);line-height:1.3}
+.sw .do{position:absolute;top:20px;right:20px}
+.do{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.share{display:flex;height:80px;border:1px solid rgb(20 18 16/.14);font:900 28px/1 var(--block)}
+.share span{display:flex;align-items:center;padding-left:min(14px,2%)}
+.logos{display:grid;grid-template-columns:repeat(6,1fr);gap:32px 14px}
+.logos li{grid-column:span 2}.logos li:nth-child(-n+2){grid-column:span 3}
+.logos a{display:inline-flex;align-items:center;min-height:44px}
+.tile{display:grid;place-items:center;height:220px;padding:20px;border:1px solid rgb(20 18 16/.14)}
+.tile img{max-width:84%;max-height:96px;display:block}
+.fonts{display:grid;gap:48px}
+.sample{overflow-wrap:anywhere;margin-bottom:10px}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.rules h3{margin-top:0}
+.rules ul{display:grid;gap:14px}
+.texts{display:grid;gap:14px}
+.txt{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:64px;padding:14px 20px;border:0;background:var(--paper);color:inherit;font:400 20px/1.4 Barlow,sans-serif;text-align:left;cursor:pointer}
+.txt .do{font-size:16px;color:var(--red)}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;margin-top:96px;padding-block:24px 40px;background:var(--ink);color:#fff;font-size:16px}
+footer a{color:#fff;display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:800px){.swatches,.swatches.four{grid-template-columns:1fr 1fr}.sw{min-height:200px;padding:16px}.sw .do{top:16px;right:16px}.sw.big{min-height:300px}.logos{grid-template-columns:1fr 1fr}.logos li,.logos li:nth-child(-n+2){grid-column:auto}.logos li:nth-child(-n+2){grid-column:1/-1}.tile{height:160px}.rules{grid-template-columns:1fr;gap:40px}section{padding-top:56px}}
+@media(max-width:800px){.swatches:not(.four) li:nth-child(2){grid-column:1/-1}}
+@media(max-width:480px){.swatches.four{grid-template-columns:1fr}.swatches.four .sw{min-height:190px}.sw b{padding-right:0}.by span{display:none}}
+/* the PDF is this page printed: node brand/pdf.mjs */
+@page{size:297mm 210mm;margin:0}
+@media print{
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+html,body{background:var(--white)}
+.top,.get,.tip,.do,footer,.rh-consent,.vh,#teksty p,body>div[aria-hidden]{display:none!important}
+.hero{height:210mm;display:flex;flex-direction:column;justify-content:center;padding:0}
+.hero>*,section{padding-inline:18mm}
+section{height:209mm;padding-block:16mm 0;break-before:page;overflow:hidden}
+h1{font-size:200px}h2{font-size:64px;margin-bottom:20px}h3{font-size:24px;margin:20px 0 10px}
+section>p{margin-top:16px;font-size:15px}
+.swatches,.swatches.four{grid-template-columns:repeat(4,1fr)}.swatches li:has(.big){grid-column:auto}
+.sw,.sw.big{min-height:0;height:170px;padding:14px;font-size:13px}.big b,.sw b{font-size:26px}.big .hex,.hex{font-size:18px}
+.share{height:48px}.tile{height:170px}.logos{gap:16px 14px}.logos a{min-height:28px;color:inherit;text-decoration:none}
+.fonts{gap:16px}.sample{font-size:44px!important;margin:0}.fonts li:nth-child(n+4) .sample{font-size:22px!important}.fonts p+p{font-size:15px}.fonts a{display:none}
+}
